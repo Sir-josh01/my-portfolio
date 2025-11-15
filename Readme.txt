@@ -46,8 +46,8 @@ Feel free to connect with me!
 ***
 
 ***Screenshots***
-![](./assets/Screenshots/screenshot-215.png)
-![](./assets/Screenshots/screenshot-216.png)
-![](./assets/Screenshots/screenshot-217.png)
-![](./assets/Screenshots/screenshot-218.png)
-![](./assets/Screenshots/screenshot-219.png)
+![](./assets/screenshots/screenshot-215.png)
+![](./assets/screenshots/screenshot-216.png)
+![](./assets/screenshots/screenshot-217.png)
+![](./assets/screenshots/screenshot-218.png)
+![](./assets/screenshots/screenshot-219.png)
