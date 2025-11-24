@@ -431,6 +431,7 @@ h6 {
   height: 40px;
   border-radius: 4px;
   transition: all 0.4s;
+  display: none;
 }
 
 .scroll-top i {
@@ -448,6 +449,8 @@ h6 {
   visibility: visible;
   opacity: 1;
 }
+
+
 
 /*--------------------------------------------------------------
 # Disable aos animation delay on mobile devices
@@ -549,7 +552,8 @@ section,
 .section {
   color: var(--default-color);
   background-color: var(--background-color);
-  padding: 60px 0;
+  padding: 10px 0;
+  /* border: 2px solid red; */
   overflow: clip;
 }
 
@@ -558,7 +562,7 @@ section,
 --------------------------------------------------------------*/
 .section-title {
   text-align: center;
-  padding-bottom: 60px;
+  padding-bottom: 10px;/* i touched here from 60px*/
   position: relative;
 }
 
@@ -578,11 +582,11 @@ section,
 # Hero Section
 --------------------------------------------------------------*/
 .hero {
-  padding-top: 60px;
+  padding-top: 20px; /* i touched here from 60px*/
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding-bottom: 120px;
+  padding-bottom: 30px; /* i touched here from 120px*/
   /* Typographic system for hero */
   /* CTAs */
   /* Meta row */

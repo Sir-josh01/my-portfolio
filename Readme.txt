@@ -20,7 +20,7 @@ A collection of my best work demonstrating skills in HTML5, CSS3, JavaScript (ES
 
 ### 🌐 Live Demo
 
-**[]**
+**[https://vercel.com/sir-josh01-projects/my-portfolio]**
 
 ### ⚙️ Local Setup
 
@@ -46,8 +46,8 @@ Feel free to connect with me!
 ***
 
 ***Screenshots***
-![](./assets/screenshots/screenshot-215.png)
-![](./assets/screenshots/screenshot-216.png)
-![](./assets/screenshots/screenshot-217.png)
-![](./assets/screenshots/screenshot-218.png)
-![](./assets/screenshots/screenshot-219.png)
+![](./assets/screenshots/Screenshot-215.png)
+![](./assets/screenshots/Screenshot-216.png)
+![](./assets/screenshots/Screenshot-217.png)
+![](./assets/screenshots/Screenshot-218.png)
+![](./assets/screenshots/Screenshot-219.png)

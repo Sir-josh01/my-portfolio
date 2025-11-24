@@ -60,15 +60,37 @@
     });
   });
 
+  //Toogle the Get-in Touch button
+  document.addEventListener('DOMContentLoaded', () => {
+    // Get the button and the contact block
+    const contactButton = document.getElementById('show-contact-btn');
+    const contactBlock = document.getElementById('contact-info-block');
+
+    if (contactButton && contactBlock) {
+        contactButton.addEventListener('click', () => {
+          console.log("hello")
+            // Toggle the Bootstrap d-none class to show/hide the block
+            contactBlock.classList.toggle('d-none');
+            
+            // Optional: Change the button text/icon when active
+            if (contactBlock.classList.contains('d-none')) {
+                contactButton.innerHTML = 'Get in touch <i class="bi bi-envelope ms-2"></i>';
+            } else {
+                contactButton.innerHTML = 'Hide info <i class="bi bi-x-circle ms-2"></i>';
+            }
+        });
+    }
+}); 
+
   /**
    * Preloader
    */
-  const preloader = document.querySelector('#preloader');
-  if (preloader) {
-    window.addEventListener('load', () => {
-      preloader.remove();
-    });
-  }
+  // const preloader = document.querySelector('#preloader');
+  // if (preloader) {
+  //   window.addEventListener('load', () => {
+  //     preloader.remove();
+  //   });
+  // }
 
   /**
    * Scroll top button
@@ -107,26 +129,26 @@
   /**
    * Animate the skills items on reveal
    */
-  let skillsAnimation = document.querySelectorAll('.skills-animation');
-  skillsAnimation.forEach((item) => {
-    new Waypoint({
-      element: item,
-      offset: '80%',
-      handler: function(direction) {
-        let progress = item.querySelectorAll('.progress .progress-bar');
-        progress.forEach(el => {
-          el.style.width = el.getAttribute('aria-valuenow') + '%';
-        });
-      }
-    });
-  });
+  // let skillsAnimation = document.querySelectorAll('.skills-animation');
+  // skillsAnimation.forEach((item) => {
+  //   new Waypoint({
+  //     element: item,
+  //     offset: '80%',
+  //     handler: function(direction) {
+  //       let progress = item.querySelectorAll('.progress .progress-bar');
+  //       progress.forEach(el => {
+  //         el.style.width = el.getAttribute('aria-valuenow') + '%';
+  //       });
+  //     }
+  //   });
+  // });
 
   /**
    * Initiate glightbox
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  // const glightbox = GLightbox({
+  //   selector: '.glightbox'
+  // });
 
   /**
    * Init isotope layout and filters
