@@ -5,6 +5,8 @@
 * Author: BootstrapMade.com
 * License: https://bootstrapmade.com/license/
 */
+// functions to delete: 
+// mobile Nav-toogle. mobile Nav-Dropdown, peloader, skills animation and waypoints, glightbix, swiper, FAQ-toogle, nav-men scrollspy,  
 
 (function() {
   "use strict";
@@ -51,17 +53,16 @@
   /**
    * Toggle mobile nav dropdowns
    */
-  document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
-    navmenu.addEventListener('click', function(e) {
-      e.preventDefault();
-      this.parentNode.classList.toggle('active');
-      this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
-      e.stopImmediatePropagation();
-    });
-  });
+  // document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
+  //   navmenu.addEventListener('click', function(e) {
+  //     e.preventDefault();
+  //     this.parentNode.classList.toggle('active');
+  //     this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
+  //     e.stopImmediatePropagation();
+  //   });
+  // });
 
   //Toogle the Get-in Touch button
-  document.addEventListener('DOMContentLoaded', () => {
     // Get the button and the contact block
     const contactButton = document.getElementById('show-contact-btn');
     const contactBlock = document.getElementById('contact-info-block');
@@ -80,7 +81,7 @@
             }
         });
     }
-}); 
+ 
 
   /**
    * Preloader
@@ -129,19 +130,19 @@
   /**
    * Animate the skills items on reveal
    */
-  // let skillsAnimation = document.querySelectorAll('.skills-animation');
-  // skillsAnimation.forEach((item) => {
-  //   new Waypoint({
-  //     element: item,
-  //     offset: '80%',
-  //     handler: function(direction) {
-  //       let progress = item.querySelectorAll('.progress .progress-bar');
-  //       progress.forEach(el => {
-  //         el.style.width = el.getAttribute('aria-valuenow') + '%';
-  //       });
-  //     }
-  //   });
-  // });
+  let skillsAnimation = document.querySelectorAll('.skills-animation');
+  skillsAnimation.forEach((item) => {
+    new Waypoint({
+      element: item,
+      offset: '80%',
+      handler: function(direction) {
+        let progress = item.querySelectorAll('.progress .progress-bar');
+        progress.forEach(el => {
+          el.style.width = el.getAttribute('aria-valuenow') + '%';
+        });
+      }
+    });
+  });
 
   /**
    * Initiate glightbox
@@ -186,30 +187,22 @@
   /**
    * Init swiper sliders
    */
-  function initSwiper() {
-    document.querySelectorAll(".init-swiper").forEach(function(swiperElement) {
-      let config = JSON.parse(
-        swiperElement.querySelector(".swiper-config").innerHTML.trim()
-      );
+  // function initSwiper() {
+  //   document.querySelectorAll(".init-swiper").forEach(function(swiperElement) {
+  //     let config = JSON.parse(
+  //       swiperElement.querySelector(".swiper-config").innerHTML.trim()
+  //     );
 
-      if (swiperElement.classList.contains("swiper-tab")) {
-        initSwiperWithCustomPagination(swiperElement, config);
-      } else {
-        new Swiper(swiperElement, config);
-      }
-    });
-  }
+  //     if (swiperElement.classList.contains("swiper-tab")) {
+  //       initSwiperWithCustomPagination(swiperElement, config);
+  //     } else {
+  //       new Swiper(swiperElement, config);
+  //     }
+  //   });
+  // }
 
-  window.addEventListener("load", initSwiper);
+  // window.addEventListener("load", initSwiper);
 
-  /**
-   * Frequently Asked Questions Toggle
-   */
-  document.querySelectorAll('.faq-item h3, .faq-item .faq-toggle, .faq-item .faq-header').forEach((faqItem) => {
-    faqItem.addEventListener('click', () => {
-      faqItem.parentNode.classList.toggle('faq-active');
-    });
-  });
 
   /**
    * Correct scrolling position upon page load for URLs containing hash links.
@@ -252,3 +245,4 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
+// })
