@@ -1745,18 +1745,6 @@ section .hero {
   letter-spacing: 0.3px;
 }
 
-@media (min-width: 992px) {
-  .portfolio .portfolio-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1200px) {
-  .portfolio .portfolio-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 50px;
-  }
-}
 
 /*--------------------------------------------------------------
 # Services Section
